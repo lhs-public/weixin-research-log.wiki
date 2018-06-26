@@ -1,1 +1,0 @@
-### [微信公众平台账号分类](https://github.com/lhs-public/weixin-research-log/wiki/WeChat#%E4%B8%80-%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%B9%B3%E5%8F%B0%E8%B4%A6%E5%8F%B7%E5%88%86%E7%B1%BB)
